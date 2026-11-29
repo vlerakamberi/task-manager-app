@@ -1,1 +1,1 @@
-# task-manager-app
+Fix: empty task title is no longer saved.
